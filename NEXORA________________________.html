@@ -1,0 +1,367 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سبد خرید و تسویه‌حساب — NEXORA</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="823c5b885a6f25ea===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#155EEF',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EEF4FF',
+        'on-primary-container': '#0B3B9E',
+        'secondary': '#111111',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#F5F5F7',
+        'on-secondary-container': '#111111',
+        'background': '#FFFFFF',
+        'on-background': '#111111',
+        'surface': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F5F5F7',
+        'surface-container': '#EFEFF2',
+        'surface-container-high': '#E8E8EC',
+        'on-surface': '#111111',
+        'on-surface-variant': '#686868',
+        'outline': '#8E8E93',
+        'outline-variant': '#E8E8E8',
+        'inverse-surface': '#111111',
+        'inverse-on-surface': '#FFFFFF',
+        'success': '#16834A',
+        'on-success': '#FFFFFF',
+        'success-container': '#E8F5EE',
+        'on-success-container': '#0E5A32',
+        'error': '#D92D20',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEECEB',
+        'on-error-container': '#911A11',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+        'section': '80px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'display-md': ['36px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '300ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+    <div class="max-w-[1360px] mx-auto px-md lg:px-xl h-[72px] flex items-center justify-between">
+      <a href="../nexora-home/NexoraHome.html" class="flex items-center gap-sm">
+        <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#111111"></rect>
+          <path d="M9 22V10L16 18.5L23 10V22" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+          <circle cx="23" cy="10" r="2" fill="#155EEF"></circle>
+        </svg>
+        <span class="font-display text-headline-sm font-extrabold" dir="ltr">NEXORA</span>
+      </a>
+      <div class="flex items-center gap-md text-label-md">
+        <a href="../nexora-category/NexoraCategory.html" class="text-on-surface-variant hover:text-primary">ادامه خرید</a>
+        <span class="text-success flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">lock</span>پرداخت امن</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-[1360px] w-full mx-auto px-md lg:px-xl py-xl flex flex-col gap-xl">
+    <!-- Mode Switcher: Cart vs 5-Step Checkout -->
+    <div class="flex flex-wrap items-center justify-between gap-md border-b border-outline-variant pb-md">
+      <h1 id="page-heading" class="font-display text-display-md-mobile lg:text-display-md text-on-surface">سبد خرید شما</h1>
+      <div class="flex items-center gap-sm">
+        <button id="btn-mode-cart" type="button" class="px-4 py-2 rounded-full bg-primary text-on-primary text-label-md font-label">سبد خرید</button>
+        <button id="btn-mode-checkout" type="button" class="px-4 py-2 rounded-full bg-surface-container-low border border-outline-variant text-on-surface text-label-md font-label">تکمیل سفارش (۵ مرحله)</button>
+      </div>
+    </div>
+
+    <!-- CART VIEW -->
+    <section id="cart-view" class="grid grid-cols-1 lg:grid-cols-12 gap-xl items-start">
+      <div id="cart-list" class="lg:col-span-8 flex flex-col gap-md"></div>
+
+      <aside class="lg:col-span-4 bg-surface-container-low rounded-2xl p-lg border border-outline-variant flex flex-col gap-md">
+        <h2 class="font-headline text-headline-sm text-on-surface">خلاصه سفارش</h2>
+        <div class="flex justify-between text-body-md"><span class="text-on-surface-variant">جمع کالاها</span><span id="sum-subtotal" class="tabular-nums">۰ تومان</span></div>
+        <div class="flex justify-between text-body-md"><span class="text-on-surface-variant">تخفیف</span><span id="sum-discount" class="text-success tabular-nums">۰ تومان</span></div>
+        <div class="flex justify-between text-body-md"><span class="text-on-surface-variant">هزینه ارسال (برآورد)</span><span class="text-success">رایگان</span></div>
+        <div class="border-t border-outline-variant pt-md flex justify-between items-baseline">
+          <span class="font-headline text-headline-sm">مبلغ قابل پرداخت</span>
+          <span id="sum-total" class="font-display text-headline-md text-primary tabular-nums">۰ تومان</span>
+        </div>
+        <button id="go-checkout-btn" type="button" class="w-full py-3.5 rounded-full bg-primary text-on-primary hover:bg-on-primary-container transition-colors text-label-lg font-label">ادامه فرآیند خرید</button>
+      </aside>
+    </section>
+
+    <!-- 5-STEP CHECKOUT VIEW -->
+    <section id="checkout-view" class="hidden flex-col gap-xl">
+      <!-- Stepper -->
+      <div class="grid grid-cols-5 gap-xs sm:gap-md bg-surface-container-low p-md rounded-2xl border border-outline-variant text-center">
+        <div data-step-ind="1" class="step-ind font-label text-label-md text-primary">۱. مشخصات</div>
+        <div data-step-ind="2" class="step-ind font-label text-label-md text-on-surface-variant">۲. نشانی</div>
+        <div data-step-ind="3" class="step-ind font-label text-label-md text-on-surface-variant">۳. روش ارسال</div>
+        <div data-step-ind="4" class="step-ind font-label text-label-md text-on-surface-variant">۴. پرداخت</div>
+        <div data-step-ind="5" class="step-ind font-label text-label-md text-on-surface-variant">۵. بازبینی</div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-xl items-start">
+        <div class="lg:col-span-8 bg-surface-container-low rounded-2xl p-xl border border-outline-variant">
+          <!-- Step 1 -->
+          <div id="step-1" class="co-step flex flex-col gap-md">
+            <h2 class="font-headline text-headline-md">مرحله ۱: مشخصات خریدار</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+              <label class="flex flex-col gap-xs"><span class="text-label-md">نام و نام خانوادگی *</span><input id="f-name" type="text" value="آرمین راد" class="rounded-md border border-outline-variant bg-surface px-md py-2.5"></label>
+              <label class="flex flex-col gap-xs"><span class="text-label-md">شماره همراه *</span><input id="f-phone" type="tel" value="۰۹۱۲۳۴۵۶۷۸۹" class="rounded-md border border-outline-variant bg-surface px-md py-2.5"></label>
+              <label class="flex flex-col gap-xs sm:col-span-2"><span class="text-label-md">ایمیل (اختیاری)</span><input id="f-email" type="email" value="armin@nexora.ir" class="rounded-md border border-outline-variant bg-surface px-md py-2.5"></label>
+            </div>
+            <p id="step1-err" class="hidden text-error text-body-sm">لطفاً نام و شماره همراه معتبر وارد کنید.</p>
+          </div>
+
+          <!-- Step 2 -->
+          <div id="step-2" class="co-step hidden flex flex-col gap-md">
+            <h2 class="font-headline text-headline-md">مرحله ۲: نشانی تحویل</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+              <label class="flex flex-col gap-xs"><span class="text-label-md">استان و شهر *</span><input id="f-city" type="text" value="تهران" class="rounded-md border border-outline-variant bg-surface px-md py-2.5"></label>
+              <label class="flex flex-col gap-xs"><span class="text-label-md">کد پستی *</span><input id="f-zip" type="text" value="۱۹۳۹۵۴۷۱۱۱" class="rounded-md border border-outline-variant bg-surface px-md py-2.5"></label>
+              <label class="flex flex-col gap-xs sm:col-span-2"><span class="text-label-md">نشانی کامل *</span><input id="f-addr" type="text" value="خیابان ولیعصر، بالاتر از پارک ساعی، پلاک ۲۴، واحد ۴" class="rounded-md border border-outline-variant bg-surface px-md py-2.5"></label>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div id="step-3" class="co-step hidden flex flex-col gap-md">
+            <h2 class="font-headline text-headline-md">مرحله ۳: روش ارسال</h2>
+            <label class="flex items-center justify-between p-md rounded-xl bg-surface border border-primary cursor-pointer">
+              <div class="flex items-center gap-sm"><input type="radio" name="ship" checked class="text-primary"><div><p class="font-label text-label-lg">ارسال اکسپرس نکسورا (۲۴ ساعته)</p><p class="text-body-sm text-on-surface-variant">بیمه کامل مرسوله و بسته‌بندی ایمن</p></div></div>
+              <span class="text-success font-label">رایگان</span>
+            </label>
+            <label class="flex items-center justify-between p-md rounded-xl bg-surface border border-outline-variant cursor-pointer">
+              <div class="flex items-center gap-sm"><input type="radio" name="ship" class="text-primary"><div><p class="font-label text-label-lg">پست پیشتاز سراسری</p><p class="text-body-sm text-on-surface-variant">تحویل ۲ تا ۴ روز کاری</p></div></div>
+              <span class="text-success font-label">رایگان</span>
+            </label>
+          </div>
+
+          <!-- Step 4 -->
+          <div id="step-4" class="co-step hidden flex flex-col gap-md">
+            <h2 class="font-headline text-headline-md">مرحله ۴: روش پرداخت (نمونه پروتوتایپ)</h2>
+            <label class="flex items-center gap-sm p-md rounded-xl bg-surface border border-primary cursor-pointer">
+              <input type="radio" name="pay" checked class="text-primary">
+              <div><p class="font-label text-label-lg">پرداخت اینترنتی با کارت‌های عضو شتاب</p><p class="text-body-sm text-on-surface-variant">شبیه‌سازی درگاه امن در نسخه پروتوتایپ (پرداخت واقعی انجام نمی‌شود)</p></div>
+            </label>
+            <label class="flex items-center gap-sm p-md rounded-xl bg-surface border border-outline-variant cursor-pointer">
+              <input type="radio" name="pay" class="text-primary">
+              <div><p class="font-label text-label-lg">پرداخت در محل (ویژه تهران)</p><p class="text-body-sm text-on-surface-variant">تسویه با دستگاه کارت‌خوان هنگام تحویل</p></div>
+            </label>
+          </div>
+
+          <!-- Step 5 -->
+          <div id="step-5" class="co-step hidden flex flex-col gap-md">
+            <h2 class="font-headline text-headline-md">مرحله ۵: بازبینی و تایید نهایی</h2>
+            <div class="p-md rounded-xl bg-surface border border-outline-variant flex flex-col gap-xs text-body-md">
+              <p><strong>تحویل‌گیرنده:</strong> <span id="rev-name">آرمین راد</span></p>
+              <p><strong>نشانی:</strong> <span id="rev-addr">تهران، خیابان ولیعصر، پلاک ۲۴</span></p>
+              <p><strong>ارسال:</strong> اکسپرس نکسورا (رایگان)</p>
+            </div>
+          </div>
+
+          <!-- Step Success -->
+          <div id="step-success" class="co-step hidden text-center py-xl flex flex-col items-center gap-md">
+            <div class="w-16 h-16 rounded-full bg-success-container text-success flex items-center justify-center"><span class="material-symbols-outlined text-[36px]">check_circle</span></div>
+            <h2 class="font-display text-headline-lg text-on-surface">سفارش شما با موفقیت ثبت شد!</h2>
+            <p class="text-body-md text-on-surface-variant">کد پیگیری سفارش: <span id="order-code" class="font-mono text-primary font-bold" dir="ltr">NX-849201</span></p>
+            <p class="text-body-sm text-on-surface-variant">(این سفارش به صورت آزمایشی در پروتوتایپ ثبت شده است)</p>
+            <a href="../nexora-account/NexoraAccount.html?section=tracking" class="px-xl py-3 rounded-full bg-primary text-on-primary text-label-lg font-label">پیگیری سفارش</a>
+          </div>
+
+          <div id="co-nav" class="flex items-center justify-between pt-lg mt-lg border-t border-outline-variant">
+            <button id="co-prev" type="button" class="px-lg py-2.5 rounded-full border border-outline-variant text-label-lg">مرحله قبل</button>
+            <button id="co-next" type="button" class="px-xl py-2.5 rounded-full bg-primary text-on-primary text-label-lg font-label">ادامه</button>
+          </div>
+        </div>
+
+        <aside class="lg:col-span-4 bg-surface-container-low rounded-2xl p-lg border border-outline-variant flex flex-col gap-sm">
+          <h3 class="font-headline text-headline-sm">خلاصه پرداخت</h3>
+          <div class="flex justify-between text-body-md"><span>مبلغ کل:</span><span id="co-total" class="font-headline text-primary tabular-nums">۶۴٬۹۰۰٬۰۰۰ تومان</span></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <script data-stitch-original-script="df2978e2a9c81b0e===../../images/prod_phone_x1.jpg|||8d51d9bd4d7d3f9f===../../images/prod_tablet_pro.jpg|||6ea6a7bcf2acf510===../../images/prod_laptop_air.jpg|||85f3babc748dc541===../../images/prod_watch_s.jpg|||86dbf0adfbd695df===../../images/prod_earbuds_pro.jpg">
+    const PRODS = {
+      'nx-phone-x1': { name: 'گوشی Nexora Ultra X1', price: 64900000, img: 'https://lh3.googleusercontent.com/aida/ALJJyrA8eVzlEhlwcv_TK_c0ETOxhqW3RaSSrLyVp3qrklDTlGUKFiFL2pBU1L_aJcDbEONm6CUh4kBFJZ-5A2mfe3Vxp6mY8eTfIOuhDuewkZD47hzS591Iz4pHAPz0dvl7-qM7VP1nc_V_ojGo0TzrKa16QNvnwE1rcvBaeFp0I595481XDOWCRBKLBv_n7fVRENBq2qYTZqSgHfTdRISUYUDIUx-xKio-VJLLgijhJX_giiB7h4XecExs' },
+      'nx-tablet-pro': { name: 'تبلت Nexora Tab Pro 12.9', price: 42500000, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDiC4oQ9V_zQwi3BByFIGzYc6yUWtMf5VzJsOGuO_kUXqFe1biPs65dyarrpIatQiQCOQoHUs6-YW0c7Jo0ZDno0ZRQsilxg-XfyERfG6G-2ZTVvE-fpHc_2ruzhz-_li4Z7M6zxX-qXCJ1dgh8whMbQ_RjGGpw57Y_frh2oxrkIpCKFQKBHFdXq_fAKVHXzP6LUWSjp2aT5IH2Rgj8a8X_LyBrzo6nt5t7AVLlN68APsFUqdfXQMZp6-A' },
+      'nx-laptop-air': { name: 'لپ‌تاپ Nexora Book Pro 16', price: 98400000, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBvLyHRX2zob5eT94TLUOpiOdtaLsRYqAFk3ouVwke0tpZm7KLocGX2EvUWU76vRMnLr2pZeWMW5q0FMSJmZaGupKRfpdQow3mvJlP9oXdCJ66m2WgtePr45tN6ko78DNT2uAdZL7WLXHujiW-D1wp-rFGTAl_-XqVQXlfoZP3P4tSDdysU1MGnNRlznU_baRqE-6s-fE44jAkXUXYZZzd0KQUUzZfNNSWA_uCiZ0bDSB8t5qrlmvFlt9w' },
+      'nx-watch-s': { name: 'ساعت هوشمند Nexora Watch S9', price: 18900000, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBLWpVlJNGkCmzYrCaYZhIhP3klWDLzFrcMsiI9jMGY5HstD41whagjtMkznJgm6ox52qWQY5RHXNmk_9y-DZVxYmffs4RLi6Ga7kn7B_nXQwqeuFs3sWZoTCUhHAbTq-ai25_YLZZgDkMz65Vpe8OI9P8fdMv7kR-VA9Qd-kO7Q6inxik3MCbmj8SJ4K0ovXmitqRxbuACFWeZJHVkPCv_-vw-GMg7Rr74Tns93JCgh8pzSi5xRA' },
+      'nx-earbuds-pro': { name: 'ایربادز Nexora Buds Pro 3', price: 11200000, img: 'https://lh3.googleusercontent.com/aida/ALJJyrArMweehhvLFe0aEQ_IbAQbntIBu9i_UopEloMcy-nPtMAK2SGoklSrNltjstp4d-QmJn9mPQsuJ-NRKeGvMaOrscm4jwV9C8JYHYKIGSQinPDleIbtu7LnAy_lBM3PF4-2KRIKQSXCeI_eI91Bz5-LOmZGwoWBHN98WFqMipvJp8ysfKm9DahiTMt_12cJE4vwqKdy9VCgWpawsYhGyrurpoJGzwqONJwgNSWup1Bh9MKC-Dc88oCXfKXS' }
+    };
+    const toFa = (n) => String(n).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
+    const fmt = (n) => toFa(Number(n).toLocaleString('en-US')) + ' تومان';
+
+    function getState() {
+      try { const r = localStorage.getItem('nexora_state'); if (r) return JSON.parse(r); } catch (e) {}
+      return { cart: [{ id: 'nx-phone-x1', qty: 1, variant: 'تیتانیوم خاکستری • ۲۵۶ گیگابایت' }], wishlist: [], compare: [] };
+    }
+    function saveState(st) { try { localStorage.setItem('nexora_state', JSON.stringify(st)); } catch (e) {} }
+
+    function renderCart() {
+      const st = getState();
+      const box = document.getElementById('cart-list');
+      if (!st.cart.length) {
+        box.innerHTML = `<div class="bg-surface-container-low rounded-2xl p-2xl border border-outline-variant text-center flex flex-col items-center gap-md"><span class="material-symbols-outlined text-[48px] text-outline">shopping_bag</span><p class="font-headline text-headline-sm">سبد خرید شما خالی است</p><a href="../nexora-category/NexoraCategory.html" class="px-xl py-3 rounded-full bg-primary text-on-primary text-label-lg">مشاهده محصولات</a></div>`;
+        document.getElementById('sum-subtotal').textContent = '۰ تومان';
+        document.getElementById('sum-total').textContent = '۰ تومان';
+        return;
+      }
+      let sub = 0;
+      box.innerHTML = st.cart.map((item, idx) => {
+        const p = PRODS[item.id] || PRODS['nx-phone-x1'];
+        sub += p.price * item.qty;
+        return `
+          <div class="bg-surface-container-low rounded-2xl p-md border border-outline-variant flex flex-col sm:flex-row items-center justify-between gap-md">
+            <div class="flex items-center gap-md w-full sm:w-auto">
+              <img src="${p.img}" alt="${p.name}" class="w-20 h-20 rounded-xl bg-surface object-contain p-xs border border-outline-variant">
+              <div>
+                <h3 class="font-headline text-headline-sm text-on-surface">${p.name}</h3>
+                <p class="text-body-sm text-on-surface-variant">${item.variant || 'مدل استاندارد'}</p>
+                <p class="text-label-lg text-primary tabular-nums mt-xs">${fmt(p.price)}</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-md">
+              <div class="inline-flex items-center rounded-full bg-surface border border-outline-variant p-1">
+                <button type="button" onclick="chgQty(${idx}, -1)" class="w-8 h-8 rounded-full hover:bg-surface-container-low">-</button>
+                <span class="w-8 text-center tabular-nums">${toFa(item.qty)}</span>
+                <button type="button" onclick="chgQty(${idx}, 1)" class="w-8 h-8 rounded-full hover:bg-surface-container-low">+</button>
+              </div>
+              <button type="button" onclick="remItem(${idx})" aria-label="حذف" class="text-error hover:bg-error-container p-2 rounded-full"><span class="material-symbols-outlined text-[20px]">delete</span></button>
+            </div>
+          </div>
+        `;
+      }).join('');
+      document.getElementById('sum-subtotal').textContent = fmt(sub);
+      document.getElementById('sum-total').textContent = fmt(sub);
+      document.getElementById('co-total').textContent = fmt(sub);
+    }
+
+    window.chgQty = (idx, d) => {
+      const st = getState();
+      st.cart[idx].qty += d;
+      if (st.cart[idx].qty <= 0) st.cart.splice(idx, 1);
+      saveState(st); renderCart();
+    };
+    window.remItem = (idx) => {
+      const st = getState(); st.cart.splice(idx, 1); saveState(st); renderCart();
+    };
+
+    let step = 1;
+    function setMode(isCheckout) {
+      document.getElementById('cart-view').classList.toggle('hidden', isCheckout);
+      document.getElementById('checkout-view').classList.toggle('hidden', !isCheckout);
+      document.getElementById('checkout-view').classList.toggle('flex', isCheckout);
+      document.getElementById('page-heading').textContent = isCheckout ? 'تکمیل خرید و پرداخت' : 'سبد خرید شما';
+      document.getElementById('btn-mode-cart').className = `px-4 py-2 rounded-full text-label-md font-label ${!isCheckout ? 'bg-primary text-on-primary' : 'bg-surface-container-low border border-outline-variant text-on-surface'}`;
+      document.getElementById('btn-mode-checkout').className = `px-4 py-2 rounded-full text-label-md font-label ${isCheckout ? 'bg-primary text-on-primary' : 'bg-surface-container-low border border-outline-variant text-on-surface'}`;
+    }
+
+    function showStep(s) {
+      step = s;
+      document.querySelectorAll('.co-step').forEach(el => el.classList.add('hidden'));
+      if (s <= 5) {
+        document.getElementById('step-' + s).classList.remove('hidden');
+        document.getElementById('co-nav').classList.remove('hidden');
+        document.getElementById('co-next').textContent = s === 5 ? 'ثبت نهایی سفارش' : 'ادامه';
+      } else {
+        document.getElementById('step-success').classList.remove('hidden');
+        document.getElementById('co-nav').classList.add('hidden');
+      }
+      document.querySelectorAll('.step-ind').forEach(el => {
+        const n = Number(el.dataset.stepInd);
+        el.className = `step-ind font-label text-label-md ${n <= s ? 'text-primary font-bold' : 'text-on-surface-variant'}`;
+      });
+    }
+
+    document.getElementById('btn-mode-cart').addEventListener('click', () => setMode(false));
+    document.getElementById('btn-mode-checkout').addEventListener('click', () => { setMode(true); showStep(1); });
+    document.getElementById('go-checkout-btn').addEventListener('click', () => { setMode(true); showStep(1); });
+    document.getElementById('co-prev').addEventListener('click', () => { if (step > 1) showStep(step - 1); else setMode(false); });
+    document.getElementById('co-next').addEventListener('click', () => {
+      if (step === 1 && !document.getElementById('f-name').value.trim()) {
+        document.getElementById('step1-err').classList.remove('hidden'); return;
+      }
+      document.getElementById('step1-err').classList.add('hidden');
+      if (step === 4) {
+        document.getElementById('rev-name').textContent = document.getElementById('f-name').value;
+        document.getElementById('rev-addr').textContent = document.getElementById('f-city').value + '، ' + document.getElementById('f-addr').value;
+      }
+      showStep(step + 1);
+    });
+
+    if (new URLSearchParams(window.location.search).get('step') === 'checkout') { setMode(true); showStep(1); }
+    renderCart();
+  </script>
+
+
+</body></html>
